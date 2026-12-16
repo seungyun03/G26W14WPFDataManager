@@ -1,0 +1,14 @@
+{
+  "success": true,
+  "passed": [
+    "SQL reads row persisted by EF Core",
+    "parameterized SQL and DBNull round-trip through EF Core",
+    "delete disabled without selection",
+    "add command persists and reloads",
+    "selection enables delete",
+    "delete persists and clears selection",
+    "DataGrid displays repository rows",
+    "EF Core opens SQL-created schema"
+  ],
+  "error": null
+}
